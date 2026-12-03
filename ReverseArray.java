@@ -1,4 +1,4 @@
-import java.util.Scanner;
+mimport java.util.Scanner;
 
 public class ReverseArray {
     public static void main(String[] args) {
