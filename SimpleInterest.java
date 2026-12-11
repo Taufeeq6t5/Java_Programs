@@ -19,5 +19,6 @@ public class SimpleInterest {
         System.out.println("Simple Interest = " + si);
 
         sc.close();
+    
     }
 }
