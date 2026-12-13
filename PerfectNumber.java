@@ -20,6 +20,6 @@ public class PerfectNumber {
         } else {
             System.out.println(num + " is not a Perfect Number");
         }
-        sc.close();
+        sc.close()
     }
 }
